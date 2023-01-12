@@ -27,19 +27,19 @@ Procedure
 Notes
 -----------------------------------------------------------------------------------------------------------------------------------------------------
 1) Why are we using OSM (Open street maps)
-There are very few sources for open source activity location/transportation route data. The only other options that are quite as vast are paid (such as Google maps API). Although we forgo a little bit of accuracy, it is in the spirit of our project (and the goal of our supervisor, Dr. Paez) to ensure that all components are open source. 
+    There are very few sources for open source activity location/transportation route data. The only other options that are quite as vast are paid (such as Google maps API). Although we forgo a little bit of accuracy, it is in the spirit of our project (and the goal of our supervisor, Dr. Paez) to ensure that all components are open source. 
 
 2) How did we come up with this tolerance? 
-Through our research, we found that:
+    Through our research, we found that:
     _"The United States government currently claims 4 meter RMS (7.8 meter 95% Confidence Interval) horizontal accuracy for civilian (SPS) GPS."_ 
 
-However, this is assuming ideal weather conditions.
+    However, this is assuming ideal weather conditions.
 
-Accounting for atmospheric inaccurances
+    Accounting for atmospheric inaccurances
     _"With most low cost GPS receivers, the horizontal error (without SA now that it is off) is specified to be within about +/- 15 meters."_
 
-Hence the 15 meter tolerance
+    Hence the 15 meter tolerance
 
 3) Why aren't we using regular HTTP requests?
-The Overpass API (formerly known as OSM Server Side Scripting, or OSM3S before 2011) is a read-only API that serves up custom selected parts of the OSM map data. The most important part is that it is READ-ONLY so, we cannot accidentally update OSM with incorrect information. This ensures the integrity of the data we are pulling from. Although there is always a risk using crowd funded data, at least we do our part to ensure we don't add inaccuracy. 
+    The Overpass API (formerly known as OSM Server Side Scripting, or OSM3S before 2011) is a read-only API that serves up custom selected parts of the OSM map data. The most important part is that it is READ-ONLY so, we cannot accidentally update OSM with incorrect information. This ensures the integrity of the data we are pulling from. Although there is always a risk using crowd funded data, at least we do our part to ensure we don't add inaccuracy. 
 
