@@ -45,7 +45,10 @@ Notes
 
 
 Implementation Plan - Identifying Activity Locations
-1. Receive Input and call API based on tolerance - Abeer, Moksha (January 12th, 2023)
+1. Receive Input and call API based on tolerance - Smita, Moksha (January 12th, 2023)
 2. Parse API output and return the possible activity locations - Smita, Moksha (January 12th, 2023)
-3. Update code to account for edge cases and add unit tests - Smita, Moksha, Abeer (January 13th, 2023)
+3. Update code to account for edge cases and add unit tests - Smita, Moksha (January 14th, 2023)
+4. Display the Activity locations on a map - Smita, Moksha (January 14th, 2023)
+
+
 
