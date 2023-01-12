@@ -3,6 +3,7 @@ This API will be used to fetch activity locations for an inputted bounded box cl
 
 Fetch Activity Locations Procedure
 Input: Set of stop episodes for a specific ID
+    
     Input example
     StopEpisode_ID | User_ID | Latitude   | Longitude  | Start time                             | Stop Time
     1              ! grandma | -23.546498 | -46.691141 | 2016-06-18 01:00:25.632773 GMT +0000   | 2016-06-18 01:01:25.672773 GMT +0000
