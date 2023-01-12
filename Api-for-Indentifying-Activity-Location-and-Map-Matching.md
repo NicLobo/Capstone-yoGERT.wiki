@@ -9,6 +9,8 @@ Input: Set of stop episodes for a specific ID
     1              ! grandma | -23.546498 | -46.691141 | 2016-06-18 01:00:25.632773 GMT +0000   | 2016-06-18 01:01:25.672773 GMT +0000
     2              ! grandma | -28.498000 | -99.691141 | 2016-07-18 01:00:25.632773 GMT +0000   | 2016-07-18 01:00:25.788773 GMT +0000
 
+Output: Set of possible activity locations 
+
     Output example
     StopEpisode_ID | Possible Activity Locations
     1              | {Pizza Pizza, 1972 Peel Avenue - Unit A1, Brampton, Ontario, L8S 0P7} {Tim Hortons, 1972 Peel Avenue - Unit A2, Brampton, Ontario}
@@ -16,4 +18,18 @@ Input: Set of stop episodes for a specific ID
 
 Procedure
   1. Receive formatted input
-  2.    
+  2. Calculate left (long), bottom (lat), right (long), top (lat) based on 15 foot tolerance
+  3. Send a get request in the following format to the openstreetmaps API
+     GET /api/0.6/map?bbox=left,bottom,right,top   
+  4. Receive response in format specified below
+  5. Parse nodes to include only local businesses
+
+
+
+How did we come up with this tolerance? 
+Through our research, we found that:
+    _"The United States government currently claims 4 meter RMS (7.8 meter 95% Confidence Interval) horizontal accuracy for civilian (SPS) GPS."_
+Accounting for the innacuracies that weather can cause 
+    _"With most low cost GPS receivers, the horizontal error (without SA now that it is off) is specified to be within about +/- 15 meters."_
+
+Hence the 15 meter tolerance
