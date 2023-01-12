@@ -1,5 +1,5 @@
 https://wiki.openstreetmap.org/wiki/API_v0.6
-This API^1 will be used to fetch activity locations for an inputted bounded box close to the stops 
+This API<sup>1</sup> will be used to fetch activity locations for an inputted bounded box close to the stops 
 
 Fetch Activity Locations Procedure
 Input: Set of stop episodes for a specific ID
@@ -18,11 +18,10 @@ Output: Set of possible activity locations
 
 Procedure
   1. Receive formatted input
-  2. Calculate left (long), bottom (lat), right (long), top (lat) based on 15 foot^2 tolerance
-  3. Use the overpy^3 library to query the system based on these latitudes 
+  2. Calculate left (long), bottom (lat), right (long), top (lat) based on 15 foot<sup>2</sup> tolerance
+  3. Use the overpy<sup>3</sup> library to query the system based on these latitudes 
   4. Receive response in format specified below
   5. Parse nodes to include only local businesses
-
 
 Notes
 -----------------------------------------------------------------------------------------------------------------------------------------------------
