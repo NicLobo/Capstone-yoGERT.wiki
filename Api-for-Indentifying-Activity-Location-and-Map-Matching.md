@@ -42,3 +42,10 @@ Notes
 3) Why aren't we using regular HTTP requests?
     The Overpass API (formerly known as OSM Server Side Scripting, or OSM3S before 2011) is a read-only API that serves up custom selected parts of the OSM map data. The most important part is that it is READ-ONLY so, we cannot accidentally update OSM with incorrect information. This ensures the integrity of the data we are pulling from. Although there is always a risk using crowd funded data, at least we do our part to ensure we don't add inaccuracy. 
 
+
+
+Implementation Plan - Identifying Activity Locations
+1. Receive Input and call API based on tolerance - Abeer, Moksha
+2. Parse API output and return the possible activity locations - Smita, Moksha
+3. Update code to account for edge cases and add unit tests - Smita, Moksha, Abeer
+
