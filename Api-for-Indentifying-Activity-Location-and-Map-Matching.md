@@ -28,9 +28,11 @@ Procedure
 
 How did we come up with this tolerance? 
 Through our research, we found that:
-    _"The United States government currently claims 4 meter RMS (7.8 meter 95% Confidence Interval) horizontal accuracy for civilian (SPS) GPS."_
+    _"The United States government currently claims 4 meter RMS (7.8 meter 95% Confidence Interval) horizontal accuracy for civilian (SPS) GPS."_ 
 
-Accounting for the inaccuracies that weather can cause 
+However, this is assuming ideal weather conditions.
+
+Accounting for atmospheric inaccurances
     _"With most low cost GPS receivers, the horizontal error (without SA now that it is off) is specified to be within about +/- 15 meters."_
 
 Hence the 15 meter tolerance
