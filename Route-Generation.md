@@ -17,7 +17,14 @@ Find shortest path for a travel episode, a set of points from start point (A) to
 * Find longest distance(m) from the start point to a point within inputted csv file. 
 * Create a network graph covering all GPS points with nodes for street intersections and edges for streets/walkways.
 * Find nodes at start, end, and stop coordinate points.
-* Find shortest path from the starting node passing all the stop nodes and ending at the destination node. 
+* Find shortest path from the starting node passing all the stop nodes and ending at the destination node. (Dijkstra's Algorithm)
+* Plot the routes on the map and save it locally. 
+#### Bus Path Pseudocode
+* Find longest distance(m) from the start point to a point within inputted csv file. 
+* Create a network graph covering all GPS points with nodes for street intersections and edges for streets/walkways.
+* Download bus stops information on the network graph and delete non accessible bus edges.
+* Find nodes at start, end, and stop coordinate points.
+* Find shortest path from the starting node passing all the stop nodes and ending at the destination node. (Dijkstra's Algorithm)
 * Plot the routes on the map and save it locally. 
 ***
 
