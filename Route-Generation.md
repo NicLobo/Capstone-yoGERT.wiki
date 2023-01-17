@@ -13,7 +13,12 @@ Find shortest path for a travel episode, a set of points from start point (A) to
 ***
 
 ### Solution  
-Coming Soon!
+#### Shortest Path Pseudocode
+* Find longest distance(m) from the start point to a point within inputted csv file. 
+* Create a network graph covering all GPS points with nodes for street intersections and edges for streets/walkways.
+* Find nodes at start, end, and stop coordinate points.
+* Find shortest path from the starting node passing all the stop nodes and ending at the destination node. 
+* Plot the routes on the map and save it locally. 
 ***
 
 ### Implementation Plan
