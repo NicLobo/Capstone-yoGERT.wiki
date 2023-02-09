@@ -22,47 +22,47 @@ To get started, please open your Linux command line application or Mac terminal.
 
 ## Recommended flow of using the toolbox's functions and how to be used: 
 
-Enter “2” to generate segments. 
+### Enter “2” to generate segments. 
 
 Application prompts you to select a CSV file for episode generation using file explorer window.  
 
-Enter “7” to map generated traces. 
+### Enter “7” to map generated traces. 
 
 Application prompts you to select a trace number out of the generated traces. For example, enter “1” to select trace #1.  
 
-Enter “3” to find activity location.  
+### Enter “3” to find activity location.  
 
-Enter “8” to map activity locations. 
+### Enter “8” to map activity locations. 
 
 Application prompts you to select a trace number out of the generated traces. For example, enter “1” to select trace #1. 
 
-Enter “5” to generate shortest route. 
+### Enter “5” to generate shortest route. 
 
 Application prompts you to select a trace number out of the generated traces. For example, enter “1” to select trace #1.  
 
 Application prompts you to select optimizer variables for detecting a route. You can either enter “time” or “length.” 
 
-Enter “9” to map shortest route generated with the recent command "5” call. 
+### Enter “9” to map shortest route generated with the recent command "5” call. 
 
-Enter “6” to generate alternative route. 
+### Enter “6” to generate alternative route. 
 
 Application prompts you to select a trace number out of the generated traces. For example, enter “1” to select trace #1.  
 
 Application prompts you to select optimizer variables for detecting a route. You can either enter “time” or “length.” 
 
-Enter “10” to map alternative route generated with the recent command “6” call. 
+### Enter “10” to map alternative route generated with the recent command “6” call. 
 
 To generate and map a different trace shortest route repeat step 5 and 6.  
 
 To generate and map a different trace alternative route repeat step 6 and 7.  
 
-Tips 
+## Tips 
 
 Check out https://www.ibm.com/docs/en/aix/7.2?topic=directories-changing-another-directory-cd-command to learn more about directory navigation.  
 
 Learn about Unix based systems file permissions here! https://www.tutorialspoint.com/unix/unix-file-permission.htm  
 
-List of module numbers: 
+## List of module numbers: 
 
 0: Exit Toolbox.  
 
