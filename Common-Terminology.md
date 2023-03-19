@@ -1,7 +1,7 @@
-**RawData **
+**RawData**
 - set of GPS for one entity
-**Trace **
+**Trace**
 - set of GPS pings for one movement behavior 
-**Episode **
+**Episode**
 - a connection between two points
 **Segment**
