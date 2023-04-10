@@ -1,4 +1,4 @@
-### To get start familiarize yourself with the geospatial terminology. 
+### To get started; familiarize yourself with the geospatial terminology. 
 - **Entity**: A uniquely identified GPS recording device for a person, animal, or object.
 - **GPS Ping**: A collection of attributes that at a minimum contain an identifier for position in space, GPS coordinate with latitude and longitude, and the time stamp.
 - **Segment**: A line connecting 2 GPS pings. 
