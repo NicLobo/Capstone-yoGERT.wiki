@@ -1,27 +1,26 @@
-Yogert step through process
-1. User clones yoGERT repository
-2. User traverses to local yoGERT repo
-3. user opens read me, sees first time setup instructions and documentation
-4. User runs setup script for environment
+###yoGERT step through process:
+1. User installs library. 
+3. User opens the repository read me file, sees first time setup instructions and documentation
+4. User prepares Python file. 
 5. Things the user could do with yoGERT
-   1. - validate gps trace data (does it have all required components?) 
+   1. Validate GPS trace data (does it have all required components?) 
         - is it invalid? 
-       - clean up gps trace data
-        - ESRI wkt form for the time
-   2. - get episode and segments from their gps trace data
-        - if data has no id, warning that assumption is these are all for the same user
-        - you upload as ONE user
-        - ID -> multiple episodes
-        - each episode has multiple trip segments 
+        - clean up GPS trace data
+        - Distinguish different traces
+   2. Get episodes and segments for each trace data
+        - mode detection enabled.
+        - each episode has multiple trip segments of one mode.  
         - each segment has a mode (walk, stop, bus, car)
-        - add an output with stop episodes 
-
-   3. - Identify activity locations for stop episodes
-        - Assumes you have gotten episodes and segments
-      - Alternative route generation
-        - Assumes you have gotten episodes and segments 
-
-6. User can view any created outputs through their preferred html viewer
-
-- the route generation module requires
-- longitude and latitude 
+        - enable statistics output if needed. 
+   3. Identify activity locations for stop episodes
+        - Assumes you have gotten episodes and segments.
+        - Get description on nearby amenities within the radius range user requests. 
+   4. Shortest route generation
+        - Assumes you have gotten episodes and segments.
+        - Generate routes for episodes or traces. 
+        - Generate routes with sampling the GPS pings to control the accuracy of the route.  
+   5. Alternative route generation
+        - Assumes you have gotten episodes and segments.
+        - Generate route for bus mode with a given trace or stop episodes. 
+6. User can view any created outputs through their preferred html viewer.
+7. User can access most outputs with CSV files. 
