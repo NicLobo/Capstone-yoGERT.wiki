@@ -1,4 +1,4 @@
-###yoGERT step through process:
+### yoGERT step through process:
 1. User installs library. 
 3. User opens the repository read me file, sees first time setup instructions and documentation
 4. User prepares Python file. 
